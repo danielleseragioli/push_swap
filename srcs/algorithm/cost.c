@@ -6,7 +6,7 @@
 /*   By: dseragio <dseragio@student.42porto.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/16 16:58:30 by dseragio          #+#    #+#             */
-/*   Updated: 2026/01/19 19:07:12 by dseragio         ###   ########.fr       */
+/*   Updated: 2026/01/22 20:06:42 by dseragio         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -96,7 +96,7 @@ int	ft_total_cost(t_stack *stack_a, t_stack *stack_b, t_stack *node)
 	return (ft_abs(cost_a) + ft_abs(cost_b));
 }
 
-void	0ft_sort_all(t_data *data)
+void	ft_sort_all(t_data *data)
 {
 	t_stack	*temp;
 	int		cost_b;

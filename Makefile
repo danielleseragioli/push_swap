@@ -6,23 +6,23 @@
 #    By: dseragio <dseragio@student.42porto.com>    +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2025/12/30 14:12:27 by dseragio          #+#    #+#              #
-#    Updated: 2026/01/21 10:21:20 by dseragio         ###   ########.fr        #
+#    Updated: 2026/01/22 20:05:48 by dseragio         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
 NAME = push_swap
 CC = cc
-CFLAGS = -Wall -Werror -Wextra -g
+CFLAGS = -Wall -Werror -Wextra -g 
 RM = rm -fr
 MAKE = make -C
 OBJ_DIR = obj
-P_PATH =./libs/printf
-L_PATH=./libs/libft
+P_PATH = srcs/libs/printf
+L_PATH = srcs/libs/libft
 LIBFT = $(L_PATH)/libft.a
 PRINTF = $(P_PATH)/libftprintf.a
 CHECKER = checker
 
-SRCS = main.c\
+SRCS =  $(addprefix srcs/, main.c\
 	   utils/checks.c\
 	   utils/free.c\
 	   utils/ft_atol.c\
@@ -42,9 +42,9 @@ SRCS = main.c\
 	   algorithm/cost.c \
 	   algorithm/cost_utils.c \
 	   libs/get_next_line/get_next_line_bonus.c\
-	   libs/get_next_line/get_next_line_utils_bonus.c\
+	   libs/get_next_line/get_next_line_utils_bonus.c)
 
-SRCS_BONUS = utils/checks.c\
+SRCS_BONUS =  $(addprefix srcs/,utils/checks.c\
 	   utils/free.c\
 	   utils/ft_atol.c\
 	   utils/index.c\
@@ -65,7 +65,7 @@ SRCS_BONUS = utils/checks.c\
 	   libs/get_next_line/get_next_line_bonus.c\
 	   libs/get_next_line/get_next_line_utils_bonus.c\
 	   checker.c \
-	   checker_utils.c\
+	   checker_utils.c)
    
 CHECKER = checker
 
