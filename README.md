@@ -110,15 +110,6 @@ This greedy approach balances solution quality with computation time, ensuring e
 
 ---
 
-## Resources
-
-- [Push_swap Subject](https://github.com/42School/push_swap)
-- [XOR Linked Lists](https://www.geeksforgeeks.org/dsa/xor-linked-list-a-memory-efficient-doubly-linked-list-set-1/)
-- [Sorting Algorithms](https://www.freecodecamp.org/portuguese/news/algoritmos-de-ordenacao-explicados-com-exemplos-em-python-java-e-c/)
-- Community guides and example repositories on GitHub
-
----
-
 All code changes were reviewed and adapted by the author to respect 42 rules
 and ensure learning objectives are met.
 
